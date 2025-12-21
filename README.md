@@ -59,7 +59,7 @@ A modern mobile application designed to **digitize, streamline, and optimize the
 ### 📲 Frontend Setup
 
 #### Install dependencies
-- npm install
+- pnpm install
 
 #### Start Expo development server
 - npx expo start
@@ -70,9 +70,9 @@ A modern mobile application designed to **digitize, streamline, and optimize the
 - cd server
 
 #### Install dependencies
-- npm install
+- pnpm install
 
 #### Start backend server in development mode
-- npm run dev
+- pnpm run dev
 
 
